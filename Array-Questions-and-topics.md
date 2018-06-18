@@ -53,7 +53,10 @@ This lists out the various questions needed to be solved in arrays :-
 
 11. **Set Matrix Zeroes** - https://leetcode.com/problems/set-matrix-zeroes/discuss/140332/C++-in-place-solution (My leetcode solution)
 
+12. **SUBSETS** - `Find all distinct subsets of a given set.`
 
+    1. Article - https://www.geeksforgeeks.org/find-distinct-subsets-given-set/
+    2. LeetCode solution - 
     
 
 
