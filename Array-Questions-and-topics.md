@@ -12,5 +12,49 @@ This lists out the various questions needed to be solved in arrays :-
     1. Article - https://www.geeksforgeeks.org/find-a-triplet-that-sum-to-a-given-value/
     2. Similar as 3-SUM, just tweak 0 to be k.
 
+3. **3-SUM CLOSEST** - `Given an array nums of n integers and an integer target, find three integers in nums such that the sum is closest to target.`
+
+    1. LeetCode Solution - https://leetcode.com/problems/3sum-closest/discuss/140006/C++-solution
+    2. Modified 3-SUM question.
+
+4. **4-SUM** - `Find four elements that sum to a given value`
+
+    1. Article - https://www.geeksforgeeks.org/?p=23327
+    2. O(n^2logn) and O(n^2) solution - https://www.geeksforgeeks.org/find-four-elements-that-sum-to-a-given-value-set-2/
+
+5. **First Missing Positive** - `Given an unsorted array, find the smallest missing positive integer.`
+
+    1. Article - https://www.geeksforgeeks.org/find-the-smallest-positive-number-missing-from-an-unsorted-array/
+    2. LeetCode solution - https://leetcode.com/problems/first-missing-positive/discuss/140326/C++-solution
+
+6. **Jump Game** - `Minimum no. of jumps required to reach the end of the array.`
+
+    1. Article - https://www.geeksforgeeks.org/minimum-number-of-jumps-to-reach-end-of-a-given-array/ (O(n^2) DP approach)
+    2. Article - https://www.geeksforgeeks.org/minimum-number-jumps-reach-endset-2on-solution/ (O(n) solution)
+    3. LeetCode solution - Gave TLE. working on it. (https://leetcode.com/problems/jump-game-ii/description/)
+
+7. **SPIRAL MATRIX** - `Consists of a number of questions on spiral matrix.`
+
+    1. Article - https://www.geeksforgeeks.org/print-a-given-matrix-in-spiral-form/ (LeetCode 54)
+    2. Article - https://www.geeksforgeeks.org/print-n-x-n-spiral-matrix-using-o1-extra-space/ (LeetCode 59)
+
+8. **Unique Paths** - `Consists of a number of DP questions.`
+
+    1. Article - https://www.geeksforgeeks.org/count-possible-paths-top-left-bottom-right-nxm-matrix/ (LeetCode 62)
+    2. Article - https://www.geeksforgeeks.org/print-all-possible-paths-from-top-left-to-bottom-right-of-a-mxn-matrix/
+    3. Article - https://www.geeksforgeeks.org/unique-paths-in-a-grid-with-obstacles/ (LeetCode 63)
+
+9. **Min Cost Path** - https://www.geeksforgeeks.org/dynamic-programming-set-6-min-cost-path/ (LeetCode 64)
+
+10. **Search A 2D Matrix** - `Write an efficient algorithm that searches for a value in an m x n matrix`
+
+    1. Article - https://www.geeksforgeeks.org/search-in-row-wise-and-column-wise-sorted-matrix/
+    2. LeetCode Solution - https://leetcode.com/problems/search-a-2d-matrix/discuss/140331/C++-O(n)-solution
+
+11. **Set Matrix Zeroes** - https://leetcode.com/problems/set-matrix-zeroes/discuss/140332/C++-in-place-solution (My leetcode solution)
+
+
+    
+
 
 
