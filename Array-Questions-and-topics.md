@@ -59,6 +59,25 @@ This lists out the various questions needed to be solved in arrays :-
     1. Article - https://www.geeksforgeeks.org/find-distinct-subsets-given-set/
     2. LeetCode solution - https://leetcode.com/problems/subsets/ (Read https://www.geeksforgeeks.org/converting-strings-numbers-cc/ before trying to solve the LeetCode problem).
     
+13. **Merge two sorted arrays** - Here are some questions related to it. (Very Imp.)
 
+    1. Article - https://www.geeksforgeeks.org/merge-two-sorted-arrays/ (O(n+m) time complexity with O(n+m) space.)
+    2. Article - https://www.geeksforgeeks.org/merge-two-sorted-arrays-o1-extra-space/ (O(mn) T.C. with O(1) space.)
+    3. Article - https://www.geeksforgeeks.org/efficiently-merging-two-sorted-arrays-with-o1-extra-space/
+    4. LeetCode - https://leetcode.com/problems/merge-sorted-array/
 
+14. **Remove Duplicates in Sorted Array** - Here are some questions related to it.
+
+    1. Article - https://www.geeksforgeeks.org/remove-duplicates-sorted-array/ (LeetCode 26)
+    2. Article - https://www.geeksforgeeks.org/find-duplicates-in-on-time-and-constant-extra-space/
+    3. LeetCode Question - https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/
+
+15. **Word Search** - Here are some questions related to it.
+
+    1. Article - https://www.geeksforgeeks.org/search-a-word-in-a-2d-grid-of-characters/
+    2. Article - https://www.geeksforgeeks.org/find-all-occurrences-of-the-word-in-a-matrix/
+
+16. **Search an element in a rotated and sorted aray** - Very imp.
+    
+    1. Article - https://www.geeksforgeeks.org/search-an-element-in-a-sorted-and-pivoted-array/
 
