@@ -77,7 +77,16 @@ This lists out the various questions needed to be solved in arrays :-
     1. Article - https://www.geeksforgeeks.org/search-a-word-in-a-2d-grid-of-characters/
     2. Article - https://www.geeksforgeeks.org/find-all-occurrences-of-the-word-in-a-matrix/
 
-16. **Search an element in a rotated and sorted aray** - Very imp.
+16. **Search an element in a rotated and sorted array** - Very imp.
     
-    1. Article - https://www.geeksforgeeks.org/search-an-element-in-a-sorted-and-pivoted-array/
+    1. Article - https://www.geeksforgeeks.org/binary-search/ (Pre-requisite)
+    2. Article - https://www.geeksforgeeks.org/search-an-element-in-a-sorted-and-pivoted-array/ (LeetCode 33)
+    3. LeetCode - https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/ (Handling duplicates, first remove duplicates from the array in-place, and then use the above method.)
+
+17. **Largest Rectangle in histogram** - Hard and important.
+
+    1. Article - https://www.geeksforgeeks.org/largest-rectangular-area-in-a-histogram-set-1/ (O(nlogn) solution)
+    2. Article - https://www.geeksforgeeks.org/largest-rectangle-under-histogram/ (O(n) solution).
+    3. LeetCode - https://leetcode.com/problems/largest-rectangle-in-histogram/description/
+
 
