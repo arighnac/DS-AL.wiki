@@ -55,8 +55,9 @@ This lists out the various questions needed to be solved in arrays :-
 
 12. **SUBSETS** - `Find all distinct subsets of a given set.`
 
+    0. Pre-requisites - https://www.geeksforgeeks.org/power-set/
     1. Article - https://www.geeksforgeeks.org/find-distinct-subsets-given-set/
-    2. LeetCode solution - 
+    2. LeetCode solution - https://leetcode.com/problems/subsets/ (Read https://www.geeksforgeeks.org/converting-strings-numbers-cc/ before trying to solve the LeetCode problem).
     
 
 
