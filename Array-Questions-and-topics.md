@@ -85,8 +85,16 @@ This lists out the various questions needed to be solved in arrays :-
 
 17. **Largest Rectangle in histogram** - Hard and important.
 
+    1. Pre-requisite - `Segment Trees` - https://www.geeksforgeeks.org/segment-tree-set-1-sum-of-given-range/ && https://www.geeksforgeeks.org/segment-tree-set-1-range-minimum-query/.
     1. Article - https://www.geeksforgeeks.org/largest-rectangular-area-in-a-histogram-set-1/ (O(nlogn) solution)
     2. Article - https://www.geeksforgeeks.org/largest-rectangle-under-histogram/ (O(n) solution).
     3. LeetCode - https://leetcode.com/problems/largest-rectangle-in-histogram/description/
+
+18. **Trapping rainwater** - `Given n non-negative integers representing an elevation map where the width of each bar is 1, compute how much water it is able to trap after raining.`
+
+    1. Article - https://www.geeksforgeeks.org/trapping-rain-water/
+    2. LeetCode 42 solution - https://leetcode.com/problems/trapping-rain-water/description/
+
+19. **Best Time To Buy and Sell Stock** - 
 
 
