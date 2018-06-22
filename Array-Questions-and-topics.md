@@ -102,5 +102,7 @@ This lists out the various questions needed to be solved in arrays :-
     1. Article - https://www.geeksforgeeks.org/largest-sum-contiguous-subarray/
     2. LeetCode - https://leetcode.com/problems/maximum-subarray/description/ ( I have a little bit twisted solution in my leetcode one, where `max_ending_here` is being compared with nums[i], not 0, to handle the case when all the numbers in the array are negative.)
     3. Article - https://www.geeksforgeeks.org/maximum-product-subarray/ (Maximum product subarray, a little bit different, and tough..!).
+    4. LeetCode - https://leetcode.com/problems/maximum-product-subarray/description/ (Tweaked code, to handle all cases).
 
+21. 
 
