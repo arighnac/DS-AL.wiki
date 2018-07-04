@@ -104,5 +104,8 @@ This lists out the various questions needed to be solved in arrays :-
     3. Article - https://www.geeksforgeeks.org/maximum-product-subarray/ (Maximum product subarray, a little bit different, and tough..!).
     4. LeetCode - https://leetcode.com/problems/maximum-product-subarray/description/ (Tweaked code, to handle all cases).
 
-21. 
+Others - 
+
+1. [Two Sum](https://www.geeksforgeeks.org/write-a-c-program-that-given-a-set-a-of-n-numbers-and-another-number-x-determines-whether-or-not-there-exist-two-elements-in-s-whose-sum-is-exactly-x/)
+2. [Find pairs whose sum is x](https://www.geeksforgeeks.org/given-two-unsorted-arrays-find-pairs-whose-sum-x/)
 
