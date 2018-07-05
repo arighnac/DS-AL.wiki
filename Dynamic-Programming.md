@@ -6,7 +6,7 @@ These are some of the most important questions of DP :--
 
 4. [Longest Palindromic Subsequence](https://www.geeksforgeeks.org/dynamic-programming-set-12-longest-palindromic-subsequence/)
 5. [Print Longest Palindromic Subsequence](https://www.geeksforgeeks.org/print-longest-palindromic-subsequence/)
-6. [Subset Sum - O(sum*n) solution)(https://www.geeksforgeeks.org/dynamic-programming-subset-sum-problem/)
+6. [Subset Sum - O(sum*n) solution](https://www.geeksforgeeks.org/dynamic-programming-subset-sum-problem/)
 7. [Subset Sum - O(sum) space solution](https://www.geeksforgeeks.org/subset-sum-problem-osum-space/)
 8. [0-1 Knapsack Problem](https://www.geeksforgeeks.org/knapsack-problem/)
 9. [Unbounded Knapsack - Any number of items can be taken](https://www.geeksforgeeks.org/unbounded-knapsack-repetition-items-allowed/)
