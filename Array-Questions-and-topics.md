@@ -108,4 +108,8 @@ Others -
 
 1. [Two Sum](https://www.geeksforgeeks.org/write-a-c-program-that-given-a-set-a-of-n-numbers-and-another-number-x-determines-whether-or-not-there-exist-two-elements-in-s-whose-sum-is-exactly-x/)
 2. [Find pairs whose sum is x](https://www.geeksforgeeks.org/given-two-unsorted-arrays-find-pairs-whose-sum-x/)
+3. [Leaders in An Array](https://www.geeksforgeeks.org/leaders-in-an-array/)
+4. [Longest Palindromic Substring - DP solution](https://www.geeksforgeeks.org/?p=25463)
+5. [Longest Palindromic Substring - Constant Space Solution](https://www.geeksforgeeks.org/longest-palindromic-substring-set-2/)
+6. [Manacher's Algorithm - Linear Time Longest Palindromic Substring](https://www.geeksforgeeks.org/manachers-algorithm-linear-time-longest-palindromic-substring-part-1/)
 
