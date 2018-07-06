@@ -5,4 +5,7 @@ Here are some important questions on Linked Lists :--
 3. [Insertion in a Linked List](https://www.geeksforgeeks.org/linked-list-set-2-inserting-a-node/)
 4. [Deletion in a Linked List](https://www.geeksforgeeks.org/linked-list-set-3-deleting-node/)
 5. [Delete node at a given position](https://www.geeksforgeeks.org/delete-a-linked-list-node-at-a-given-position/)
-6. 
+6. [Deleting a list](https://www.geeksforgeeks.org/write-a-function-to-delete-a-linked-list/)
+7. [Print Middle of a Linked List](https://www.geeksforgeeks.org/write-a-c-function-to-print-the-middle-of-the-linked-list/)
+8. [Delete Nth node from the end of a LL](https://www.geeksforgeeks.org/nth-node-from-the-end-of-a-linked-list/)
+
