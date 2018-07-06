@@ -9,3 +9,6 @@ Here are some important questions on Linked Lists :--
 7. [Print Middle of a Linked List](https://www.geeksforgeeks.org/write-a-c-function-to-print-the-middle-of-the-linked-list/)
 8. [Delete Nth node from the end of a LL](https://www.geeksforgeeks.org/nth-node-from-the-end-of-a-linked-list/)
 
+9. [Detect a loop in Linked List - Floyd's Cycle Finding Algorithm.](https://www.geeksforgeeks.org/detect-loop-in-a-linked-list/)
+10. [Length of loop of the LL](https://www.geeksforgeeks.org/find-length-of-loop-in-linked-list/)
+11. [Detect and remove loop in Linked List](https://www.geeksforgeeks.org/detect-and-remove-loop-in-a-linked-list/)
