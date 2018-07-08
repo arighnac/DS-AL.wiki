@@ -16,4 +16,11 @@ Here are some important questions on Linked Lists :--
 13. [Reverse in groups of given size](https://www.geeksforgeeks.org/reverse-a-list-in-groups-of-given-size/)
 14. [Check whether LL is palindrome](https://www.geeksforgeeks.org/function-to-check-if-a-singly-linked-list-is-palindrome/)
 15. [Find the intersection point of two LL](https://www.geeksforgeeks.org/write-a-function-to-get-the-intersection-point-of-two-linked-lists/)
-16. 
+16. [Remove duplicates from sorted Linked Lists](https://www.geeksforgeeks.org/remove-duplicates-from-a-sorted-linked-list/)
+17. [Remove duplicates from an unsorted LL](https://www.geeksforgeeks.org/remove-duplicates-from-an-unsorted-linked-list/)
+18. [Segregate odd and even node of an LL](https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/)
+19. [Merge two Sorted LLs](https://www.geeksforgeeks.org/?p=3622)
+20. [Merge Sort for a Linked List](https://www.geeksforgeeks.org/merge-sort-for-linked-list/)
+21. [Union and Intersection of Two Linked Lists](https://www.geeksforgeeks.org/union-and-intersection-of-two-linked-lists/)
+22. [Intersection of two sorted LLs](https://www.geeksforgeeks.org/intersection-of-two-sorted-linked-lists/)
+23. [
