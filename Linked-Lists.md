@@ -43,3 +43,5 @@ Here are some important questions on Linked Lists :--
 40. [Flattening a Linked List](https://www.geeksforgeeks.org/flattening-a-linked-list/)
 41. [Check if a linked list is Circular Linked List](https://www.geeksforgeeks.org/check-if-a-linked-list-is-circular-linked-list/)
 42. [Merge two sorted LLs such that the merged list is in reverse order](https://www.geeksforgeeks.org/merge-two-sorted-linked-lists-such-that-merged-list-is-in-reverse-order/)
+43. [Partition Linked List](https://www.geeksforgeeks.org/partitioning-a-linked-list-around-a-given-value-and-keeping-the-original-order/)
+44. [Insertion Sort For Linked List](https://www.geeksforgeeks.org/insertion-sort-for-singly-linked-list/)
