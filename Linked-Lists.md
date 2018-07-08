@@ -23,4 +23,7 @@ Here are some important questions on Linked Lists :--
 20. [Merge Sort for a Linked List](https://www.geeksforgeeks.org/merge-sort-for-linked-list/)
 21. [Union and Intersection of Two Linked Lists](https://www.geeksforgeeks.org/union-and-intersection-of-two-linked-lists/)
 22. [Intersection of two sorted LLs](https://www.geeksforgeeks.org/intersection-of-two-sorted-linked-lists/)
-23. [
+23. [Queue Implementation using LL](https://www.geeksforgeeks.org/queue-set-2-linked-list-implementation/)
+24. [Add two numbers represented by linked lists](https://www.geeksforgeeks.org/add-two-numbers-represented-by-linked-lists/)
+25. [Extract leaves of a Binary Tree into a Doubly Linked List](https://www.geeksforgeeks.org/connect-leaves-doubly-linked-list/)
+26. 
