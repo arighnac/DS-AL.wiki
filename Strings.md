@@ -10,3 +10,6 @@ Some important string question :__
 8. [Pattern Searching - KMP algorithm](https://www.geeksforgeeks.org/searching-for-patterns-set-2-kmp-algorithm/)
 9. [Pattern Searching - Rabin-Karp Algorithm](https://www.geeksforgeeks.org/searching-for-patterns-set-3-rabin-karp-algorithm/)
 10. [Print string ignoring alternate occurrences of a character](https://www.geeksforgeeks.org/print-string-ignoring-alternate-occurrences-character/)
+11. [Anagram Substring Search](https://www.geeksforgeeks.org/anagram-substring-search-search-permutations/)
+12. [Strings that match a specific pattern in a dictionary](https://www.geeksforgeeks.org/find-all-strings-that-match-specific-pattern-in-a-dictionary/)
+13. [Implement your own atoi](https://www.geeksforgeeks.org/write-your-own-atoi/)
