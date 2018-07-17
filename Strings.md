@@ -14,3 +14,6 @@ Some important string question :__
 12. [Strings that match a specific pattern in a dictionary](https://www.geeksforgeeks.org/find-all-strings-that-match-specific-pattern-in-a-dictionary/)
 13. [Implement your own atoi](https://www.geeksforgeeks.org/write-your-own-atoi/)
 14. [Run-Length Encoding](https://www.geeksforgeeks.org/run-length-encoding/)
+15. [Multiply large strings](https://www.geeksforgeeks.org/multiply-large-numbers-represented-as-strings/)
+16. [Converting Roman to Integer](https://www.geeksforgeeks.org/converting-roman-numerals-decimal-lying-1-3999/)
+17. [Converting integer to Roman](https://www.geeksforgeeks.org/converting-decimal-number-lying-between-1-to-3999-to-roman-numerals/)
