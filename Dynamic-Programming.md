@@ -20,3 +20,5 @@ These are some of the most important questions of DP :--
 16. [Longest Decreasing Subsequence - A variation of LIS](https://www.geeksforgeeks.org/longest-decreasing-subsequence/)
 17. [Longest Bitonic Subsequence](https://www.geeksforgeeks.org/dynamic-programming-set-15-longest-bitonic-subsequence/)
 18. [Longest Repeated Subsequence](https://www.geeksforgeeks.org/longest-repeated-subsequence/)
+19. [Interleaved String](https://www.geeksforgeeks.org/check-whether-a-given-string-is-an-interleaving-of-two-other-given-strings-set-2/)
+
