@@ -115,4 +115,8 @@ Others -
 7. [Next greater number with same set of digits](https://www.geeksforgeeks.org/find-next-greater-number-set-digits/)
 8. [Longest Common Prefix - Set 1](https://www.geeksforgeeks.org/longest-common-prefix-set-1-word-by-word-matching/), [Set 2](https://www.geeksforgeeks.org/longest-common-prefix-set-2-character-by-character-matching/), [Set 3](https://www.geeksforgeeks.org/longest-common-prefix-set-5-using-trie/), [Set 4](https://www.geeksforgeeks.org/longest-common-prefix-set-4-binary-search/).
 9. [Find the element that appears once.](https://www.geeksforgeeks.org/find-the-element-that-appears-once/)
-10. 
+10. [Minimum element in a rotated and sorted array](https://www.geeksforgeeks.org/find-minimum-element-in-a-sorted-and-rotated-array/)
+11. [Nth element in a set formed by two arrays](https://www.geeksforgeeks.org/find-nth-item-set-formed-sum-two-arrays/)
+12. [Row with the maximum no. of 1's](https://www.geeksforgeeks.org/find-the-row-with-maximum-number-1s/)
+13. [Two non-repeating elements in an array of repeating elements](https://www.geeksforgeeks.org/find-two-non-repeating-elements-in-an-array-of-repeating-elements/)
+14. [Generate n-bit binary gray codes](https://www.geeksforgeeks.org/given-a-number-n-generate-bit-patterns-from-0-to-2n-1-so-that-successive-patterns-differ-by-one-bit/)
