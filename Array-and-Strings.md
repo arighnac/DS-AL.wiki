@@ -113,5 +113,5 @@ Others -
 5. [Longest Palindromic Substring - Constant Space Solution](https://www.geeksforgeeks.org/longest-palindromic-substring-set-2/)
 6. [Manacher's Algorithm - Linear Time Longest Palindromic Substring](https://www.geeksforgeeks.org/manachers-algorithm-linear-time-longest-palindromic-substring-part-1/)
 7. [Next greater number with same set of digits](https://www.geeksforgeeks.org/find-next-greater-number-set-digits/)
-8. [
+8. [Longest Common Prefix - Set 1](https://www.geeksforgeeks.org/longest-common-prefix-set-1-word-by-word-matching/), [Set 2](https://www.geeksforgeeks.org/longest-common-prefix-set-2-character-by-character-matching/), [Set 3](https://www.geeksforgeeks.org/longest-common-prefix-set-5-using-trie/), [Set 4](https://www.geeksforgeeks.org/longest-common-prefix-set-4-binary-search/).
 
