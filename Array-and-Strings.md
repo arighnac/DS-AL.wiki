@@ -112,4 +112,6 @@ Others -
 4. [Longest Palindromic Substring - DP solution](https://www.geeksforgeeks.org/?p=25463)
 5. [Longest Palindromic Substring - Constant Space Solution](https://www.geeksforgeeks.org/longest-palindromic-substring-set-2/)
 6. [Manacher's Algorithm - Linear Time Longest Palindromic Substring](https://www.geeksforgeeks.org/manachers-algorithm-linear-time-longest-palindromic-substring-part-1/)
+7. [Next greater number with same set of digits](https://www.geeksforgeeks.org/find-next-greater-number-set-digits/)
+8. [
 
