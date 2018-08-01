@@ -21,4 +21,13 @@ These are some of the most important questions of DP :--
 17. [Longest Bitonic Subsequence](https://www.geeksforgeeks.org/dynamic-programming-set-15-longest-bitonic-subsequence/)
 18. [Longest Repeated Subsequence](https://www.geeksforgeeks.org/longest-repeated-subsequence/)
 19. [Interleaved String](https://www.geeksforgeeks.org/check-whether-a-given-string-is-an-interleaving-of-two-other-given-strings-set-2/)
-
+20. [Coin change](https://www.geeksforgeeks.org/dynamic-programming-set-7-coin-change/)
+21. [Edit Distance](https://www.geeksforgeeks.org/dynamic-programming-set-5-edit-distance/)
+22. [Min Cost Path](https://www.geeksforgeeks.org/dynamic-programming-set-6-min-cost-path/)
+23. [Rod cutting](
+24. [Minimum Partition](https://www.geeksforgeeks.org/partition-a-set-into-two-subsets-such-that-the-difference-of-subset-sums-is-minimum/)
+25. [Partition Problem](https://www.geeksforgeeks.org/dynamic-programming-set-18-partition-problem/)
+26. [No. of ways to cover a distance](https://www.geeksforgeeks.org/count-number-of-ways-to-cover-a-distance/)
+27. [Egg Dropping Puzzle](https://www.geeksforgeeks.org/dynamic-programming-set-11-egg-dropping-puzzle/)
+28. [Maximum size rectangle with all 1s](https://www.geeksforgeeks.org/maximum-size-rectangle-binary-sub-matrix-1s/)
+29. 
